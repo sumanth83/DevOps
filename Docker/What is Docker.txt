@@ -1,0 +1,9 @@
+What is Docker?
+
+Docker is a platform for developing, shipping, and running applications in containers. 
+Containers package your application with all its dependencies, ensuring it runs consistently 
+across different environments.
+
+A simple way to think about it:
+
+Docker = “Put my application + its dependencies into a box so it runs the same everywhere.”
