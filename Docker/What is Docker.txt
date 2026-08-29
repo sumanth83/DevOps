@@ -1,0 +1,28 @@
+Definition:1
+
+Docker is a platform for developing, shipping, and running applications in containers. 
+Containers package your application with all its dependencies, ensuring it runs consistently 
+across different environments.
+
+
+Definition:2
+Docker is a tool that packages your application and everything it needs to run into a container.
+
+
+eg:A simple way to think about it:
+
+Docker = “Put my application + its dependencies into a box so it runs the same everywhere.”
+
+Think of a container as a box:
+
+┌───────────────────────────┐
+│       Docker Container    │
+│                           │
+│   Your Application        │
+│   Python                  │
+│   Libraries               │
+│   Configuration           │
+│                           │
+└───────────────────────────┘
+
+That box can then run on another machine that has Docker.
